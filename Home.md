@@ -54,7 +54,7 @@ Inside these plugins have these:
 
     4. JMeter
 
-    5. jmeter-rapi-plugin
+    5. [jmeter-rapi-plugin](https://github.com/bobcode99/jmeter-rapi-plugin/wiki/Download-guide)
 
 1. Get the [sample Rapi test case](https://github.com/SideeX/example/raw/main/example_testsuites/clickAt_example.zip). 
 
