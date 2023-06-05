@@ -42,8 +42,58 @@ Inside these plugins have these:
 	
 	Parse the Rapi `.json` result inside the `.csv`, generate the load-test report.
 	
+# Quickstart
 
-Useful link:
+1. Download these:
+
+    1. Java
+
+    2. Rapi runner 
+
+    3. Selenium server
+
+    4. JMeter
+
+    5. jmeter-rapi-plugin
+
+1. Get the [sample Rapi test case](https://github.com/SideeX/example/raw/main/example_testsuites/clickAt_example.zip). 
+
+    Unzip it, the testcase path: `/home/user/Downloads/clickAt_example/clickAt.html`
+
+    (You also can record test case by using Rapi Recorder) 
+
+2. Start the Selenium server.
+
+    If you using Selenium 4.9.0 
+
+    You can start selenium server by running
+
+    ```bash
+    java -jar selenium-server-4.9.0.jar standalone --selenium-manager true
+    ```
+
+3. Open JMeter, open the [sample test-plan](https://github.com/bobcode99/jmeter-rapi-plugin/blob/main/test-plan/test-plan-rapi-sample.jmx) 
+    
+    Make sure that the Rapi runner path, test case file path, browser additional arguments have been set.
+
+4. Start test by click the Start button 
+
+    <img width="32" alt="圖片" src="https://github.com/bobcode99/jmeter-rapi-plugin/assets/39816893/12f107fe-646d-4ad9-80d7-8289ad821ae0">
+    
+    If the NumberOfThreads inside ThreadGroup value is 3. That means the sampler will run 3 times at the same times, in other words there will be 3 browser execute the test case.
+
+5. Generate report
+
+    Select `@rapi - Rapi Result Generator`.
+
+    Click `Browse...` to select the .csv
+
+    After select, click `Generate Report`
+
+
+# Useful link
 
 - Chrome/Edge additional args: https://peter.sh/experiments/chromium-command-line-switches/
 - Firefox: https://wiki.mozilla.org/Firefox/CommandLineOptions#Browser
+- Rapi User Guide: https://hackmd.io/@Rapi/book
+
