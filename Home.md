@@ -1,5 +1,5 @@
 Welcome to the jmeter-rapi-plugin wiki!
-# Download Guide
+# Download Guide ⏬
 ## Using Plugins Manager to install
 
 > Download [plugins-manager.jar](https://jmeter-plugins.org/get/) and put it into lib/ext directory, then restart JMeter.
@@ -19,7 +19,7 @@ Click button `Apply Changes and Restart JMeter`
 
 <img width="258" alt="圖片" src="https://github.com/bobcode99/jmeter-rapi-plugin/assets/39816893/f979f2e2-3d75-4ed9-b932-ffe977824052">
 
-# Introduction
+# Introduction 
 
 ## Each elements
 
@@ -71,7 +71,7 @@ Inside these plugins have these:
 
 ## Setup JMeter Test Plan
 
-### ⚠️ Note
+### Note⚠️
 
 * `@rapi - Rapi Runner Config` only need to set one time.
 
@@ -85,7 +85,7 @@ Example:
 
 * Meaning: 5 Chrome will run runs Rapi Test Case continuously for 60 minutes. 
 
-# Quickstart
+# Quick-start 
 
 1. Download these:
 
