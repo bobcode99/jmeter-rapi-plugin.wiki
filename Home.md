@@ -75,13 +75,13 @@ Inside these plugins have these:
 
     1. Java
 
-    2. Rapi runner 
+    2. [Rapi runner](https://github.com/RapiTest/rapi-runner/releases) 
 
     3. Selenium server
 
-    4. JMeter
+    4. [JMeter](https://jmeter.apache.org/download_jmeter.cgi) (Version 5.5)
 
-    5. [jmeter-rapi-plugin](https://github.com/bobcode99/jmeter-rapi-plugin/wiki/Download-guide)
+    5. [jmeter-rapi-plugin](https://github.com/bobcode99/jmeter-rapi-plugin/wiki#using-plugins-manager-to-install)
 
 1. Get the [sample Rapi test case](https://github.com/SideeX/example/raw/main/example_testsuites/clickAt_example.zip). 
 
@@ -110,7 +110,10 @@ Inside these plugins have these:
     
     ![圖片](https://github.com/bobcode99/jmeter-rapi-plugin/assets/39816893/02acb956-1f1c-4499-896a-ec092f37d094)
 
-    If the NumberOfThreads inside ThreadGroup value is 3. That means the sampler will run 3 times at the same times, in other words there will be 3 browser execute the test case.
+    If the `Number Of Threads` inside `Thread Group` value is `3`. That means the sampler will run 3 times at the same times, in other words there will be 3 browser execute the test case.
+
+    Example:
+
 
 5. Generate report
 
@@ -120,6 +123,15 @@ Inside these plugins have these:
 
     After select, click `Generate Report`
 
+# Distributed JMeter Rapi
+
+![Distributed jmeter rapi](https://user-images.githubusercontent.com/39816893/245762307-f9181acf-ad13-4f49-9624-32547abc1b2a.png)
+
+JMeter provide [Distributed Testing](https://jmeter.apache.org/usermanual/jmeter_distributed_testing_step_by_step.html). You can also run this plugin in Distributed Test.
+
+⚠️ Note that each Worker Nodes also need have open Selenium Server, [Rapi runner](https://github.com/RapiTest/rapi-runner/releases) installed on specific path.
+
+Recommended use Kubernetes to run the Distributed Testing with Rapi plugin load test. Please check: [distributed-jmeter-rapi-k8s](https://github.com/bobcode99/distributed-jmeter-rapi-k8s)
 
 # Useful link
 
