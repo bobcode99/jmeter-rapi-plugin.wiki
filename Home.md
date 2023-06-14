@@ -2,8 +2,6 @@ Welcome to the jmeter-rapi-plugin wiki!
 # Download Guide
 ## Using Plugins Manager to install
 
-
-
 > Download [plugins-manager.jar](https://jmeter-plugins.org/get/) and put it into lib/ext directory, then restart JMeter.
 > 
 > https://jmeter-plugins.org/install/Install/
@@ -22,6 +20,8 @@ Click button `Apply Changes and Restart JMeter`
 <img width="258" alt="圖片" src="https://github.com/bobcode99/jmeter-rapi-plugin/assets/39816893/f979f2e2-3d75-4ed9-b932-ffe977824052">
 
 # Introduction
+
+## Each elements
 
 These plugins is can let you run Rapi test case inside JMeter.
 
@@ -69,6 +69,22 @@ Inside these plugins have these:
 	
 	<img width="830" alt="圖片" src="https://github.com/bobcode99/jmeter-rapi-plugin/assets/39816893/1c529754-fda0-464b-a971-8019e1fcbd68">
 
+## Setup JMeter Test Plan
+
+### ⚠️ Note
+
+* `@rapi - Rapi Runner Config` only need to set one time.
+
+Example:
+
+![圖片](https://github.com/bobcode99/jmeter-rapi-plugin/assets/39816893/af8eef23-087b-47f1-a88a-b953f305208b)
+
+* Number of Threads (users): 5
+
+* Duration (seconds): 3600
+
+* Meaning: 5 Chrome will run runs Rapi Test Case continuously for 60 minutes. 
+
 # Quickstart
 
 1. Download these:
@@ -112,16 +128,13 @@ Inside these plugins have these:
 
     If the `Number Of Threads` inside `Thread Group` value is `3`. That means the sampler will run 3 times at the same times, in other words there will be 3 browser execute the test case.
 
-    Example:
-
-
 5. Generate report
 
     Select `@rapi - Rapi Result Generator`.
 
     Click `Browse...` to select the .csv
 
-    After select, click `Generate Report`
+    After select, click `Generate Report`. The report will automatically use the default browser to open.
 
 # Distributed JMeter Rapi
 
