@@ -1,4 +1,25 @@
 Welcome to the jmeter-rapi-plugin wiki!
+# Download Guide
+## Using Plugins Manager to install
+
+
+
+> Download [plugins-manager.jar](https://jmeter-plugins.org/get/) and put it into lib/ext directory, then restart JMeter.
+> 
+> https://jmeter-plugins.org/install/Install/
+
+![圖片](https://github.com/bobcode99/jmeter-rapi-plugin/assets/39816893/3b6e68e6-c322-4f99-8c07-504db8d949ea)
+
+![圖片](https://github.com/bobcode99/jmeter-rapi-plugin/assets/39816893/889685c5-4bcb-4e9f-b8ae-a3d4b647ef2a)
+
+
+After that search rapi
+
+<img width="1018" alt="圖片" src="https://github.com/bobcode99/jmeter-rapi-plugin/assets/39816893/82c4e591-18c7-4e40-ae41-7415ba9c1d52">
+
+Click button `Apply Changes and Restart JMeter`
+
+<img width="258" alt="圖片" src="https://github.com/bobcode99/jmeter-rapi-plugin/assets/39816893/f979f2e2-3d75-4ed9-b932-ffe977824052">
 
 # Introduction
 
@@ -13,6 +34,8 @@ Inside these plugins have these:
 
 	<img width="830" alt="圖片" src="https://github.com/bobcode99/jmeter-rapi-plugin/assets/39816893/d5090a59-64f4-4f85-bc31-ef3d33d99226">
 
+	![圖片](https://github.com/bobcode99/jmeter-rapi-plugin/assets/39816893/f3e714c8-0a4c-4d8f-973f-ba7257624136)
+
 2. Config Element
 	1. `@rapi - Rapi Runner Config`
 	
@@ -22,8 +45,11 @@ Inside these plugins have these:
 	
 	You may need to add the browser additional argument by adding these Browser Config:
 	
+	![圖片](https://github.com/bobcode99/jmeter-rapi-plugin/assets/39816893/d649de92-7bb6-430e-9e7c-d1fe842a460d)
+
+
 	2. `@rapi - Chrome Config`
-	
+
 	The Chrome browser additional argument config.
 	
 	3. `@rapi - Firefox Config`
@@ -34,14 +60,15 @@ Inside these plugins have these:
 	
 	The MicrosoftEdge browser additional argument config.
 
-	You can 
-
-	
 3. Listener
 	1. `@rapi - Rapi Result Generator`
 	
 	Parse the Rapi `.json` result inside the `.csv`, generate the load-test report.
+
+	![圖片](https://github.com/bobcode99/jmeter-rapi-plugin/assets/39816893/9ebc6504-92b6-42a0-b3ce-8a92132fd0c7)
 	
+	<img width="830" alt="圖片" src="https://github.com/bobcode99/jmeter-rapi-plugin/assets/39816893/1c529754-fda0-464b-a971-8019e1fcbd68">
+
 # Quickstart
 
 1. Download these:
@@ -80,6 +107,9 @@ Inside these plugins have these:
 
     <img width="32" alt="圖片" src="https://github.com/bobcode99/jmeter-rapi-plugin/assets/39816893/12f107fe-646d-4ad9-80d7-8289ad821ae0">
     
+    
+    ![圖片](https://github.com/bobcode99/jmeter-rapi-plugin/assets/39816893/02acb956-1f1c-4499-896a-ec092f37d094)
+
     If the NumberOfThreads inside ThreadGroup value is 3. That means the sampler will run 3 times at the same times, in other words there will be 3 browser execute the test case.
 
 5. Generate report
