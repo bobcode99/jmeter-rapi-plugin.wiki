@@ -138,7 +138,7 @@ Example:
 
 # Distributed JMeter Rapi
 
-![Distributed jmeter rapi](https://user-images.githubusercontent.com/39816893/245762307-f9181acf-ad13-4f49-9624-32547abc1b2a.png)
+![Distributed jmeter rapi](https://user-images.githubusercontent.com/39816893/246041351-6ac3330f-3c7d-4984-ad0f-6946fed891a4.png)
 
 JMeter provide [Distributed Testing](https://jmeter.apache.org/usermanual/jmeter_distributed_testing_step_by_step.html). You can also run this plugin in Distributed Test.
 
