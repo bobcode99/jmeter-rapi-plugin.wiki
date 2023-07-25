@@ -136,6 +136,11 @@ Example:
 
     After select, click `Generate Report`. The report will automatically use the default browser to open.
 
+# Generate Report
+
+1. Using `@rapi - Rapi Result Generator`
+2. Using ![Command line tools](https://github.com/bobcode99/jmeter-rapi-plugin/wiki/Rapi-Report-Generator-Command-line-tools)
+
 # Distributed JMeter Rapi
 
 ![Distributed jmeter rapi](https://user-images.githubusercontent.com/39816893/246041351-6ac3330f-3c7d-4984-ad0f-6946fed891a4.png)
