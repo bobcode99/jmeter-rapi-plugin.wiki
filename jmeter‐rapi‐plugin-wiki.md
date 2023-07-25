@@ -139,7 +139,7 @@ Example:
 # Generate Report
 
 1. Using `@rapi - Rapi Result Generator`
-2. Using ![Command line tools](https://github.com/bobcode99/jmeter-rapi-plugin/wiki/Rapi-Report-Generator-Command-line-tools)
+2. Using [Command line tools](https://github.com/bobcode99/jmeter-rapi-plugin/wiki/Rapi-Report-Generator-Command-line-tools)
 
 # Distributed JMeter Rapi
 
