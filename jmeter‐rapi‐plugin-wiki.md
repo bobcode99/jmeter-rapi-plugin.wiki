@@ -1,6 +1,9 @@
 Welcome to the jmeter-rapi-plugin wiki!
 # Download Guide ⏬
-## Using Plugins Manager to install
+
+Choose one method to install
+
+## Method 1: Using Plugins Manager to install
 
 > Download [plugins-manager.jar](https://jmeter-plugins.org/get/) and put it into lib/ext directory, then restart JMeter.
 > 
@@ -18,6 +21,25 @@ After that search rapi
 Click button `Apply Changes and Restart JMeter`
 
 <img width="258" alt="圖片" src="https://github.com/bobcode99/jmeter-rapi-plugin/assets/39816893/f979f2e2-3d75-4ed9-b932-ffe977824052">
+
+> [!NOTE]  
+> Highlights information that users should take into account, even when skimming.
+
+> [!IMPORTANT]  
+> Crucial information necessary for users to succeed.
+
+> [!WARNING]  
+> Critical content demanding immediate user attention due to potential risks.
+
+
+## Method 2: Install manually
+To install the Rapi JMeter plugin manually, follow these steps:
+
+1. Download the [rapi-jmeter-plugins-1.0.1-jar-with-dependencies.jar](https://github.com/bobcode99/jmeter-rapi-plugin/releases/download/v1.0.1/rapi-jmeter-plugins-1.0.1-jar-with-dependencies.jar) file.
+
+2. Place the downloaded JAR file under the `apache-jmeter/lib/ext/` directory.
+    
+
 
 # Introduction 
 
