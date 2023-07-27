@@ -22,15 +22,19 @@ Click button `Apply Changes and Restart JMeter`
 
 <img width="258" alt="圖片" src="https://github.com/bobcode99/jmeter-rapi-plugin/assets/39816893/f979f2e2-3d75-4ed9-b932-ffe977824052">
 
-> [!NOTE]  
-> Highlights information that users should take into account, even when skimming.
+### Note
+When using Method 1 to download, the following files will be found in the respective directories:
 
-> [!IMPORTANT]  
-> Crucial information necessary for users to succeed.
+Under `apache-jmeter/lib/ext/`:
+- `rapi-jmeter-plugins-1.0.1.jar`
 
-> [!WARNING]  
-> Critical content demanding immediate user attention due to potential risks.
+Under `apache-jmeter/lib/`:
+- `rapi-jmeter-report-1.0.4.jar`
+- `json-simple-1.1.1.jar`
+- `opencsv-5.7.1.jar`
+- `rapi-api-java-1.0.1.jar`
 
+Please make sure to place these files in their corresponding directories as mentioned above during the installation process.
 
 ## Method 2: Install manually
 To install the Rapi JMeter plugin manually, follow these steps:
