@@ -1,4 +1,10 @@
 Welcome to the jmeter-rapi-plugin wiki!
+
+# Needed JMeter, Java version ⚠️
+
+* JMeter version 5.5
+* **Java 11 or above**
+
 # Download Guide ⏬
 
 Choose one method to install
