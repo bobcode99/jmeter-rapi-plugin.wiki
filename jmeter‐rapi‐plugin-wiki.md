@@ -101,6 +101,8 @@ Inside these plugins have these:
 	
 	<img width="830" alt="圖片" src="https://github.com/bobcode99/jmeter-rapi-plugin/assets/39816893/1c529754-fda0-464b-a971-8019e1fcbd68">
 
+Timeline report details please check [Timeline-report-wiki](https://github.com/bobcode99/jmeter-rapi-plugin/wiki/Timeline-report-wiki).
+
 ## Setup JMeter Test Plan
 
 ### Note⚠️
