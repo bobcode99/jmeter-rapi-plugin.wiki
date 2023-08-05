@@ -6,7 +6,7 @@ Timeline report is powered by [Chart.js](https://www.chartjs.org/).
 
 <img width="318" alt="圖片" src="https://github.com/bobcode99/jmeter-rapi-plugin/assets/39816893/5bb27201-d750-49d9-bc1a-06820b833af3">
 
-By default Zoom and Pan will be enabled. (Enabled will be green, disable will be red)
+By default Zoom and Pan will be enabled. 
 
 Firstly can disable "Toogle Pan". 
 
